@@ -1,0 +1,38 @@
+{
+    "id": "test-system",
+    "title": "Test System",
+    "description": "Following a mix of https://foundryvtt.com/article/system-development/ and https://foundryvtt.wiki/en/development/guides/SD-tutorial",
+    "version": "1.0.0",
+    "compatibility": {
+        "minimum": 14,
+        "verified": 14
+    },
+    "authors": [{
+        "name": "Chibbleation"
+            }],
+    "esmodules": ["test-system.mjs"],
+    "styles": ["styles/test-system.css"],
+    "documentTypes":{
+        "Actor": {
+            "hero": {
+                "htmlFields": ["background.biography"]
+            },
+            "villain": {
+                "htmlFields": ["background.biography"]
+            },
+            "pawn":{}
+        },
+        "Item":{
+            "weapon": {},
+            "spell": {}
+        }
+    },
+    "socket": false,
+    "initiative": "1d20",
+    "grid": {
+        "distance": 10,
+        "units": "ft"
+    },
+    "primaryTokenAttribute": "resources.health",
+    "secondaryTokenAttribute": "resources.power"
+}

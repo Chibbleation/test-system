@@ -1,0 +1,12 @@
+<form class = "{{cssClass}} {{actor.type}} flexcol" autocomplete = "off">
+
+    <header class="sheet-header">
+        <img class="profile-img" src="{{document.img}}" data-action="editImage" data-edit="img" title="{{document.name}}" height="100" width="100"/>
+        <div class="header-fields">
+            <h1 class="charname"><input type="text" name="name" value="{{document.name}}" placeholder="Name"/></h1>
+            <div class="resources grid grid-2col">{{this.document.system.resources.health.value}} / {{this.document.system.resources.health.max}}</div>
+            <div class="resources grid grid-2col">{{this.document.system.resources.power.value}} / {{this.document.system.resources.power.max}}</div>
+        </div>
+    </header>
+
+</form>
